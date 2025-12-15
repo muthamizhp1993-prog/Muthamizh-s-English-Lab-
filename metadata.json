@@ -1,0 +1,8 @@
+{
+  "name": "Muthamizh's English Lab",
+  "description": "An intelligent study companion that generates interactive flashcards and quizzes from your documents and prompts using Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
